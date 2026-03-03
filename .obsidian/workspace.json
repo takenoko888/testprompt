@@ -1,0 +1,237 @@
+{
+  "main": {
+    "id": "198e5632f6d77c71",
+    "type": "split",
+    "children": [
+      {
+        "id": "c98d156d7c51d489",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "dce9a1dc24276ade",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "練習_PartA_ナラティブ防衛/partA_result.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "partA_result"
+            }
+          },
+          {
+            "id": "83ef3727d5c65530",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "まとめ.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "まとめ"
+            }
+          }
+        ],
+        "currentTab": 1
+      }
+    ],
+    "direction": "vertical"
+  },
+  "left": {
+    "id": "2672ce31ebdb0ff9",
+    "type": "split",
+    "children": [
+      {
+        "id": "7f7cc57db42cb69d",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "f42a2aaf259bd667",
+            "type": "leaf",
+            "state": {
+              "type": "file-explorer",
+              "state": {
+                "sortOrder": "alphabetical",
+                "autoReveal": false
+              },
+              "icon": "lucide-folder-closed",
+              "title": "ファイルエクスプローラ"
+            }
+          },
+          {
+            "id": "14e99a37e7f1902e",
+            "type": "leaf",
+            "state": {
+              "type": "search",
+              "state": {
+                "query": "",
+                "matchingCase": false,
+                "explainSearch": false,
+                "collapseAll": false,
+                "extraContext": false,
+                "sortOrder": "alphabetical"
+              },
+              "icon": "lucide-search",
+              "title": "検索"
+            }
+          },
+          {
+            "id": "376a7fa9cffaad67",
+            "type": "leaf",
+            "state": {
+              "type": "bookmarks",
+              "state": {},
+              "icon": "lucide-bookmark",
+              "title": "ブックマーク"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "horizontal",
+    "width": 300
+  },
+  "right": {
+    "id": "2b540b4b66ec87f5",
+    "type": "split",
+    "children": [
+      {
+        "id": "344101413fa417da",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "60d767513f609465",
+            "type": "leaf",
+            "state": {
+              "type": "backlink",
+              "state": {
+                "file": "練習_PartA_ナラティブ防衛/partA_result.md",
+                "collapseAll": false,
+                "extraContext": false,
+                "sortOrder": "alphabetical",
+                "showSearch": false,
+                "searchQuery": "",
+                "backlinkCollapsed": false,
+                "unlinkedCollapsed": true
+              },
+              "icon": "links-coming-in",
+              "title": "partA_resultへのバックリンク"
+            }
+          },
+          {
+            "id": "ebf9ecad02ac56dd",
+            "type": "leaf",
+            "state": {
+              "type": "outgoing-link",
+              "state": {
+                "file": "練習_PartA_ナラティブ防衛/partA_result.md",
+                "linksCollapsed": false,
+                "unlinkedCollapsed": true
+              },
+              "icon": "links-going-out",
+              "title": "partA_resultからのアウトゴーイングリンク"
+            }
+          },
+          {
+            "id": "d4689edaacd0e8c6",
+            "type": "leaf",
+            "state": {
+              "type": "tag",
+              "state": {
+                "sortOrder": "frequency",
+                "useHierarchy": true,
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-tags",
+              "title": "タグ"
+            }
+          },
+          {
+            "id": "284b3bc6255d0f0c",
+            "type": "leaf",
+            "state": {
+              "type": "all-properties",
+              "state": {
+                "sortOrder": "frequency",
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-archive",
+              "title": "すべてのプロパティ"
+            }
+          },
+          {
+            "id": "e58d4a85fee7dcfd",
+            "type": "leaf",
+            "state": {
+              "type": "outline",
+              "state": {
+                "file": "練習_PartA_ナラティブ防衛/partA_result.md",
+                "followCursor": false,
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-list",
+              "title": "partA_resultのアウトライン"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "horizontal",
+    "width": 300,
+    "collapsed": true
+  },
+  "left-ribbon": {
+    "hiddenItems": {
+      "switcher:クイックスイッチャーを開く": false,
+      "graph:グラフビューを開く": false,
+      "canvas:新規キャンバスを作成": false,
+      "daily-notes:今日のデイリーノートを開く": false,
+      "templates:テンプレートを挿入": false,
+      "command-palette:コマンドパレットを開く": false,
+      "bases:新規ベースを作成": false
+    }
+  },
+  "active": "83ef3727d5c65530",
+  "lastOpenFiles": [
+    "練習_PartA_ナラティブ防衛/partA_result.md",
+    "まとめ.md",
+    "練習_PartA_ナラティブ防衛/partA_log.md",
+    "プロンプトまとめ/section3_生成芸術.md",
+    "練習_PartA_ナラティブ防衛",
+    "提出前チェックリスト_印刷用.md",
+    "試験当日_環境セットアップ.md",
+    "模擬シナリオ/scenario_biz_A.md",
+    "模擬シナリオ/scenario_math_A.md",
+    "模擬シナリオ/scenario_s3_B.md",
+    "模擬シナリオ/scenario_s3_A.md",
+    "模擬シナリオ/scenario_s2_B.md",
+    "模擬シナリオ/scenario_s2_A.md",
+    "模擬シナリオ/scenario_s1_B.md",
+    "模擬シナリオ/scenario_s1_A.md",
+    "模擬シナリオ/README_使い方.md",
+    "模擬シナリオ",
+    "チートシート/数理公式集.md",
+    "チートシート/動画音声ツール_操作手順.md",
+    "チートシート/KaTeX_構文早見表.md",
+    "チートシート/Mermaid_構文早見表.md",
+    "チートシート/Midjourney_パラメータ早見表.md",
+    "チートシート",
+    "試験中テンプレート/ファイル名一覧_コピペ用.md",
+    "試験中テンプレート/結果_template.md",
+    "試験中テンプレート/対話ログ_template.md",
+    "試験中テンプレート",
+    "プロンプトまとめ/専門_ビジネスケース演習.md",
+    "プロンプトまとめ/section2_群知能制御.md",
+    "プロンプトまとめ/section1_概念転用.md",
+    "プロンプトまとめ",
+    "count.ps1",
+    "section1_概念転用"
+  ]
+}
